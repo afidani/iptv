@@ -1,0 +1,127 @@
+{
+  "_epg_notice": "Los enlaces heredados de iptv-org.github.io/epg/guides/ devuelven 404 actualmente porque iptv-org dejó de alojar guías pregeneradas en GitHub Pages. Mantienen el esquema configurable aquí; puedes reemplazarlos por guías XMLTV activas desde https://github.com/iptv-org/epg/blob/master/GUIDES.md o poner epg_enabled en false si no deseas cabecera x-tvg-url.",
+  "epg_enabled": true,
+  "legacy_seed_files": [
+    {
+      "path": "iptv.ca",
+      "default_country": "ca"
+    },
+    {
+      "path": "iptv",
+      "default_country": null
+    }
+  ],
+  "free_tv": {
+    "enabled": false,
+    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  },
+  "countries": [
+    {
+      "order": 1,
+      "code": "ar",
+      "name": "Argentina",
+      "group_title": "01 - Argentina",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/ar.m3u",
+      "free_tv_groups": ["Argentina"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/ar/directv.com.ar.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/ar/mi.tv.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 2,
+      "code": "ca",
+      "name": "Canadá",
+      "group_title": "02 - Canadá",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/ca.m3u",
+      "free_tv_groups": ["Canada"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/ca/tvhebdo.com.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/ca/tvtv.us.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 3,
+      "code": "us",
+      "name": "USA",
+      "group_title": "03 - USA",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/us.m3u",
+      "free_tv_groups": ["United States", "USA"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/us/tvguide.com.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/us/tvtv.us.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 4,
+      "code": "ir",
+      "name": "Irán",
+      "group_title": "04 - Irán",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/ir.m3u",
+      "free_tv_groups": ["Iran"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/ir/telewebion.com.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 5,
+      "code": "es",
+      "name": "España",
+      "group_title": "05 - España",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/es.m3u",
+      "free_tv_groups": ["Spain"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/es/movistarplus.es.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/es/gatotv.com.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 6,
+      "code": "it",
+      "name": "Italia",
+      "group_title": "06 - Italia",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/it.m3u",
+      "free_tv_groups": ["Italy"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/it/guidatv.sky.it.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/it/raiplay.it.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 7,
+      "code": "fr",
+      "name": "Francia",
+      "group_title": "07 - Francia",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+      "free_tv_groups": ["France"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/fr/chaines-tv.orange.fr.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/fr/telecablesat.fr.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 8,
+      "code": "de",
+      "name": "Alemania",
+      "group_title": "08 - Alemania",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "free_tv_groups": ["Germany"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/de/hd-plus.de.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/de/magentatv.de.epg.xml.gz"
+      ]
+    },
+    {
+      "order": 9,
+      "code": "gb",
+      "name": "Reino Unido",
+      "group_title": "09 - Reino Unido",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/gb.m3u",
+      "free_tv_groups": ["United Kingdom", "UK"],
+      "epg_urls": [
+        "https://iptv-org.github.io/epg/guides/uk/bt.com.epg.xml.gz",
+        "https://iptv-org.github.io/epg/guides/uk/virginmedia.com.epg.xml.gz"
+      ]
+    }
+  ]
+}
