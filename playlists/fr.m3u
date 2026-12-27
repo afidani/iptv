@@ -25,10 +25,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-name="Automoto la chaine (720p)" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="07 - Francia",Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="beINSports1.qa@France" tvg-name="beIN Sports 1 France (1080p)" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="07 - Francia",beIN Sports 1 France (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-name="Berbere TV (1080p)" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="07 - Francia",Berbere TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 #EXTINF:-1 tvg-id="BFMTV.fr@SD" tvg-name="BFM TV (1080p)" tvg-logo="https://i.imgur.com/YJCcczD.png" group-title="07 - Francia",BFM TV (1080p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BFM2.fr@HD" tvg-name="BFM2 (1080p)" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" group-title="07 - Francia",BFM2 (1080p)
@@ -37,24 +33,12 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="BrionnaisTV.fr@SD" tvg-name="Brionnais TV (720p)" tvg-logo="https://i.imgur.com/y94bhqX.jpg" group-title="07 - Francia",Brionnais TV (720p)
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
-#EXTINF:-1 tvg-id="CStar.fr@SD" tvg-name="C Star (1080p)" tvg-logo="https://i.imgur.com/w4kAX1V.png" group-title="07 - Francia",C Star (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
 #EXTINF:-1 tvg-id="Caillou.fr@SD" tvg-name="Caillou" tvg-logo="https://i.imgur.com/RgKaoe4.png" group-title="07 - Francia",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr@SD" tvg-name="Canal J (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="07 - Francia",Canal J (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
-#EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-name="Canal+ (1080p)" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="07 - Francia",Canal+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-name="Canal+ Box Office (1080p)" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="07 - Francia",Canal+ Box Office (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" tvg-name="Canal+ Docs (1080p)" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="07 - Francia",Canal+ Docs (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-name="Canal+ Foot (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="07 - Francia",Canal+ Foot (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr@SD" tvg-name="Cannes Lerins TV (1080p)" tvg-logo="https://i.imgur.com/atlgnum.png" group-title="07 - Francia",Cannes Lerins TV (1080p)
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-name="Cartoon Network CEE France (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="07 - Francia",Cartoon Network CEE France (720p)
-http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche (540p)" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" group-title="07 - Francia",Chasse & Peche (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-name="Cine 666 by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" group-title="07 - Francia",Cine 666 by Pluto TV
@@ -85,10 +69,6 @@ https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-name="Cine+ Classic (1080p)" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="07 - Francia",Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" tvg-name="Cine+ Emotion (1080p)" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="07 - Francia",Cine+ Emotion (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-name="Cine+ Frisson (1080p)" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="07 - Francia",Cine+ Frisson (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-id="CNews.fr@SD" tvg-name="CNews (1080p)" tvg-logo="https://i.imgur.com/sSNhk2g.png" group-title="07 - Francia",CNews (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1 tvg-id="CNEWSPRIME.fr@HD" tvg-name="CNEWS PRIME (1080p)" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" group-title="07 - Francia",CNEWS PRIME (1080p)
@@ -103,10 +83,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playli
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="DetectiveConan.us@France" tvg-name="Detective Conan France (720p)" tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512" group-title="07 - Francia",Detective Conan France (720p)
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-name="Discovery Channel (France) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="07 - Francia",Discovery Channel (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-name="Disney Channel (France) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="07 - Francia",Disney Channel (France) (720p)
-http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="DossiersFBI.us@France" tvg-name="Dossiers FBI" tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="07 - Francia",Dossiers FBI
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 #EXTINF:-1 tvg-id="EmotionL.fr@SD" tvg-name="Emotion L (1080p)" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="07 - Francia",Emotion L (1080p)
@@ -186,20 +162,12 @@ http://99.27.51.147:8080/M6/index.m3u8
 http://99.27.51.147:8080/Gulli/index.m3u8
 #EXTINF:-1 tvg-id="LouisLaBrocante.us@France" tvg-name="Louis La Brocante" tvg-logo="https://i.imgur.com/I1w7rFb.png" group-title="07 - Francia",Louis La Brocante
 https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
-#EXTINF:-1 tvg-id="M6Music.fr@SD" tvg-name="M6 Music (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="07 - Francia",M6 Music (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
-#EXTINF:-1 tvg-id="M6.fr@SD" tvg-name="M6 SD (1080p)" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="07 - Francia",M6 SD (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 #EXTINF:-1 tvg-id="Mangas.fr@SD" tvg-name="Mangas (720p)" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="07 - Francia",Mangas (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-name="MCM Top (France) (1080p)" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="07 - Francia",MCM Top (France) (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="MDL.fr@SD" tvg-name="MDL (720p)" tvg-logo="https://i.imgur.com/REN30bx.png" group-title="07 - Francia",MDL (720p)
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Melody.fr@SD" tvg-name="Melody (720p)" tvg-logo="https://i.imgur.com/9GVyQ6x.png" group-title="07 - Francia",Melody (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-name="Mezzo (1080p)" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="07 - Francia",Mezzo (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-id="MotorvisionPlus.de@SD" tvg-name="Motorvision+ (720p)" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="07 - Francia",Motorvision+ (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@FR" tvg-name="Mr Bean Animated FR (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="07 - Francia",Mr Bean Animated FR (1080p)
@@ -218,8 +186,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.fr@SD" tvg-name="Nicktoons (France) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" group-title="07 - Francia",Nicktoons (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="NovelasTV.fr@SD" tvg-name="Novelas TV (1080p)" tvg-logo="https://i.imgur.com/HZw19jM.png" group-title="07 - Francia",Novelas TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr@HD" tvg-name="NOVO19 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" group-title="07 - Francia",NOVO19 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@FR" tvg-name="One Piece FR" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="07 - Francia",One Piece FR
@@ -228,14 +194,6 @@ https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #EXTINF:-1 tvg-id="ParisPremiere.fr@SD" tvg-name="Paris Premiere (720p)" tvg-logo="https://i.imgur.com/ily4bEm.png" group-title="07 - Francia",Paris Premiere (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" tvg-name="Piwi+ (1080p)" tvg-logo="https://i.imgur.com/Ahckjj2.png" group-title="07 - Francia",Piwi+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlus.fr@SD" tvg-name="Planete+ (1080p)" tvg-logo="https://i.imgur.com/RMbMGMg.png" group-title="07 - Francia",Planete+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusAventure.fr@SD" tvg-name="Planete+ Aventure (1080p)" tvg-logo="https://i.imgur.com/h09sbN0.png" group-title="07 - Francia",Planete+ Aventure (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" tvg-name="Planete+ Crime (1080p)" tvg-logo="https://i.imgur.com/xGGBbun.png" group-title="07 - Francia",Planete+ Crime (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTV90sClassics.de@FR" tvg-name="Pluto TV 90's Classics" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" group-title="07 - Francia",Pluto TV 90's Classics
 https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimaux.de@FR" tvg-name="Pluto TV Animaux" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="07 - Francia",Pluto TV Animaux
@@ -280,14 +238,10 @@ https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr@SD" tvg-name="Qwest TV Jazz & Beyond (1080p)" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="07 - Francia",Qwest TV Jazz & Beyond (1080p)
 https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
-#EXTINF:-1 tvg-id="RFMTV.fr@SD" tvg-name="RFM TV (1080p)" tvg-logo="https://i.imgur.com/FVDTJxW.png" group-title="07 - Francia",RFM TV (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="RMC Decouverte (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="07 - Francia",RMC Decouverte (1080p)
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life (1080p)" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="07 - Francia",RMC Life (1080p)
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
-#EXTINF:-1 tvg-id="RMCSport1.fr@SD" tvg-name="RMC Sport 1 (1080p)" tvg-logo="https://i.imgur.com/NsFTG7u.png" group-title="07 - Francia",RMC Sport 1 (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-name="RMC Story (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="07 - Francia",RMC Story (1080p)
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
 #EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-name="RTL9 (720p)" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="07 - Francia",RTL9 (720p)
@@ -314,12 +268,8 @@ https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 #EXTINF:-1 tvg-id="T18.fr@HD" tvg-name="T18 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" group-title="07 - Francia",T18 (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-name="TCM Cinema (1080p)" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="07 - Francia",TCM Cinema (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TebeoTV.fr@SD" tvg-name="Tebeo TV (576i)" tvg-logo="https://i.imgur.com/WdZWBEd.png" group-title="07 - Francia",Tebeo TV (576i)
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-name="Teletoon+ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="07 - Francia",Teletoon+ (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1 tvg-id="Teva.fr@SD" tvg-name="Teva (720p)" tvg-logo="https://i.imgur.com/kDW0hN5.png" group-title="07 - Francia",Teva (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1.fr@SD" tvg-name="TF1 (1080p)" tvg-logo="https://i.imgur.com/QxHt9NC.png" group-title="07 - Francia",TF1 (1080p)
@@ -328,10 +278,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TFX.fr@SD" tvg-name="TFX (1080p)" tvg-logo="https://i.imgur.com/d91GcVf.png" group-title="07 - Francia",TFX (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TiJi.fr@SD" tvg-name="TiJi (France) (1080p)" tvg-logo="https://i.imgur.com/ZjsfAGb.png" group-title="07 - Francia",TiJi (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
-#EXTINF:-1 tvg-id="TMC.fr@SD" tvg-name="TMC (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png" group-title="07 - Francia",TMC (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 #EXTINF:-1 tvg-id="ToutlemondedetesteChris.de@FR" tvg-name="Tout le monde deteste Chris" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png" group-title="07 - Francia",Tout le monde deteste Chris
 https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 #EXTINF:-1 tvg-id="ToutelHistoire.fr@SD" tvg-name="Toute l'Histoire (720p)" tvg-logo="https://i.imgur.com/xRfyQYn.png" group-title="07 - Francia",Toute l'Histoire (720p)
@@ -354,8 +300,6 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr@SD" tvg-name="TV3V (720p)" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" group-title="07 - Francia",TV3V (720p)
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
-#EXTINF:-1 tvg-id="TV5Monde.fr@SD" tvg-name="TV5 Monde (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png" group-title="07 - Francia",TV5 Monde (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-name="TV5Monde France Belgium Switzerland Monaco (720p)" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="07 - Francia",TV5Monde France Belgium Switzerland Monaco (720p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV7Colmar.fr@SD" tvg-name="TV7 Colmar (576p)" tvg-logo="https://i.imgur.com/kSdGi43.png" group-title="07 - Francia",TV7 Colmar (576p)
@@ -368,12 +312,8 @@ https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es@FR" tvg-name="Voyages & Saveurs (720p)" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" group-title="07 - Francia",Voyages & Saveurs (720p)
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-#EXTINF:-1 tvg-id="W9.fr@SD" tvg-name="W9 (1080p)" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="07 - Francia",W9 (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 #EXTINF:-1 tvg-id="WalkerTexasRanger.us@France" tvg-name="Walker Texas Ranger" tvg-logo="https://i.imgur.com/0N7EhuD.png" group-title="07 - Francia",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-name="Warner TV (France) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="07 - Francia",Warner TV (France) (1080p)
-http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 tvg-id="Yaquelaveritequicompte.us@France" tvg-name="Y'a que la verite qui compte" tvg-logo="https://i.imgur.com/MDHN2Vc.png" group-title="07 - Francia",Y'a que la verite qui compte
 https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-name="Zee One French (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="07 - Francia",Zee One French (720p)
